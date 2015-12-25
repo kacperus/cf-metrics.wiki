@@ -4,7 +4,7 @@ cf-metrics is a long missing code coverage tool for Adobe ColdFusion. Since cfus
 # Supported Features
 * ColdFusion 8, 9, 10, 11 covered
 * CFC components and CFM templates handled
-* <cfscript> tag with it's content supported
+* `<cfscript>` tag with it's content supported
 * small footprint on the template execution
 * generated JAVA classes size increased by 5% (on average)
 * no manual code instrumentation required
