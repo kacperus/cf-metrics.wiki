@@ -1,4 +1,3 @@
-#FAQ
 ## What is the AspecJ used for?
 AspectJ is used to modify some of the core cfusion.jar classes responsible for cfm templates compilation.
 
